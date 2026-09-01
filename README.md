@@ -10,5 +10,6 @@ Link to view website: https://reubenezera.github.io/IshaTimeLimitCalculator/
 ### 3. Input your current location (optional)
 ### 4. Click "Calculate"
 
+
 ## DISCLAIMER
 Islamic scholars have differed over the time limit to pray Isha. I personally follow the opinion that the latest is until half the night has passed. Please seek knowledge from real, qualified scholars to learn about Islamic rulings.
