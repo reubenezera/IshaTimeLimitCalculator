@@ -1,0 +1,356 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Create project file structure": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012326
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237029873
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237358583
+      }
+    ],
+    "2.1 Implement `parseTime(hhMm)` and `formatTime(totalMinutes)`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012505
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237364553
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237490650
+      }
+    ],
+    "2.3 Implement `validateTime(value)`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012539
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237369952
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237496822
+      }
+    ],
+    "2.5 Implement `computeNightInterval(maghribMin, fajrMin)`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012574
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237374567
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237503286
+      }
+    ],
+    "2.7 Implement `computeHalfNight(nightInterval)`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012613
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237380593
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237512099
+      }
+    ],
+    "2.9 Implement `computeIshaLimit(maghribMin, halfNight)`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012646
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237386728
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237518254
+      }
+    ],
+    "2.11 Implement `formatDuration(totalMinutes)`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012706
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237392106
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238146944
+      }
+    ],
+    "3. Checkpoint — Ensure all pure function tests pass": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012764
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238169716
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238276180
+      }
+    ],
+    "4.1 Implement the full semantic HTML skeleton": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012797
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238175431
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238282958
+      }
+    ],
+    "4.2 Implement the result section and detail panel": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012837
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238181596
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238289043
+      }
+    ],
+    "5.1 Implement `clearErrors()` and `renderErrors(errors)`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012866
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238295592
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238374078
+      }
+    ],
+    "5.2 Implement `renderResult(result)`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012897
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238303573
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238379924
+      }
+    ],
+    "5.3 Implement `toggleDetails()`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012941
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238309438
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238387880
+      }
+    ],
+    "5.4 Implement `handleSubmit(event)` and wire the form": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237012973
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238394108
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238770919
+      }
+    ],
+    "6. Checkpoint — Verify form submission, validation, and result display work end-to-end": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237013005
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238791870
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788239079758
+      }
+    ],
+    "7.1 Implement base layout and typography": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237013031
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238798105
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788239086635
+      }
+    ],
+    "7.2 Implement color, contrast, and interactive states": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237013063
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238804740
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788239397745
+      }
+    ],
+    "7.3 Implement detail panel show/hide CSS": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237013105
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238810814
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788239404260
+      }
+    ],
+    "8. Final checkpoint — Ensure all tests pass and accessibility requirements are met": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788237013180
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788239410690
+      },
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788239591021
+      }
+    ],
+    "2. Implement pure calculation functions in `js/script.js`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238147131
+      }
+    ],
+    "4. Build the HTML structure in `index.html`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238289141
+      }
+    ],
+    "5. Implement DOM controller layer in `js/script.js`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788238770967
+      }
+    ],
+    "7. Implement styles in `css/style.css`": [
+      {
+        "executionId": "69cf0699-40e4-4772-b2fe-af868b393e0c",
+        "chatSessionId": "sess_27853c38-955f-4344-a563-be8b55d033b6",
+        "timestamp": 1788239404291
+      }
+    ]
+  }
+}

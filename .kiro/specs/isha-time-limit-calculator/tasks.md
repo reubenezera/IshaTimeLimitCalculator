@@ -6,13 +6,13 @@ Build a self-contained, three-file (index.html, css/style.css, js/script.js) web
 
 ## Tasks
 
-- [ ] 1. Create project file structure
+- [x] 1. Create project file structure
   - Create `index.html`, `css/style.css`, and `js/script.js` as empty files in the correct paths
   - Ensure no additional files or directories are created beyond these three
   - _Requirements: 7.1, 7.2_
 
-- [ ] 2. Implement pure calculation functions in `js/script.js`
-  - [ ] 2.1 Implement `parseTime(hhMm)` and `formatTime(totalMinutes)`
+- [x] 2. Implement pure calculation functions in `js/script.js`
+  - [x] 2.1 Implement `parseTime(hhMm)` and `formatTime(totalMinutes)`
     - `parseTime`: split on ":", return `hours * 60 + minutes` as integer
     - `formatTime`: pad hours and minutes to two digits, return `"HH:MM"` string
     - Expose both on a plain `Calculator` namespace object for testability
@@ -20,74 +20,74 @@ Build a self-contained, three-file (index.html, css/style.css, js/script.js) web
 
 
 
-  - [ ] 2.3 Implement `validateTime(value)`
+  - [x] 2.3 Implement `validateTime(value)`
     - Return `true` if value matches `/^([01]\d|2[0-3]):([0-5]\d)$/`, `false` otherwise
     - Must return `false` for empty string and whitespace-only strings
     - _Requirements: 2.1, 2.2, 2.3, 2.4_
 
 
 
-  - [ ] 2.5 Implement `computeNightInterval(maghribMin, fajrMin)`
+  - [x] 2.5 Implement `computeNightInterval(maghribMin, fajrMin)`
     - Return `(fajrMin + 1440) - maghribMin`
     - _Requirements: 3.1, 3.2, 3.3, 3.4_
 
 
 
-  - [ ] 2.7 Implement `computeHalfNight(nightInterval)`
+  - [x] 2.7 Implement `computeHalfNight(nightInterval)`
     - Return `Math.floor(nightInterval / 2)`
     - _Requirements: 4.1, 6.2_
 
 
 
-  - [ ] 2.9 Implement `computeIshaLimit(maghribMin, halfNight)`
+  - [x] 2.9 Implement `computeIshaLimit(maghribMin, halfNight)`
     - Return `(maghribMin + halfNight) % 1440`
     - _Requirements: 4.2, 4.3, 4.4_
 
 
 
-  - [ ] 2.11 Implement `formatDuration(totalMinutes)`
+  - [x] 2.11 Implement `formatDuration(totalMinutes)`
     - Return `"Xh Ym"` string, e.g. `630 → "10h 30m"`, `45 → "0h 45m"`
     - _Requirements: 5.6, 5.7_
 
 
 
-- [ ] 3. Checkpoint — Ensure all pure function tests pass
+- [x] 3. Checkpoint — Ensure all pure function tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 4. Build the HTML structure in `index.html`
-  - [ ] 4.1 Implement the full semantic HTML skeleton
+- [x] 4. Build the HTML structure in `index.html`
+  - [x] 4.1 Implement the full semantic HTML skeleton
     - Add `<form id="calculator-form" novalidate>` with fields for Maghrib, Fajr, and optional location
     - Each time field: `<label>`, `<input type="time">`, and `<span class="error" role="alert">` error span
     - Location field: `<label>`, `<input type="text">`, hint `<span>` linked via `aria-describedby`
     - Add `<button type="submit">Calculate</button>`
     - _Requirements: 1.1, 1.2, 1.3, 1.4, 8.1, 8.5_
 
-  - [ ] 4.2 Implement the result section and detail panel
+  - [x] 4.2 Implement the result section and detail panel
     - Add `<section id="result" hidden aria-live="polite">` containing result display elements
     - Include `#result-isha` (primary result), `#result-maghrib`, `#result-fajr`, `#result-location`
     - Add toggle button `#toggle-details` with `aria-expanded="false"` and `aria-controls="detail-panel"`
     - Add `<div id="detail-panel" hidden>` with `#result-night-interval` and `#result-half-night`
     - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8_
 
-- [ ] 5. Implement DOM controller layer in `js/script.js`
-  - [ ] 5.1 Implement `clearErrors()` and `renderErrors(errors)`
+- [x] 5. Implement DOM controller layer in `js/script.js`
+  - [x] 5.1 Implement `clearErrors()` and `renderErrors(errors)`
     - `clearErrors`: clear all error span text content and hide them
     - `renderErrors`: write error messages into the corresponding `<span role="alert">` elements adjacent to each input; show each non-empty error span
     - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5, 2.6_
 
-  - [ ] 5.2 Implement `renderResult(result)`
+  - [x] 5.2 Implement `renderResult(result)`
     - Populate `#result-isha`, `#result-maghrib`, `#result-fajr`, `#result-location`, `#result-night-interval`, `#result-half-night` from the `CalculationResult` object
     - Remove the `hidden` attribute from `#result` to make the section visible
     - Conditionally show/hide `#result-location` based on whether location is non-empty
     - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.6, 5.7_
 
-  - [ ] 5.3 Implement `toggleDetails()`
+  - [x] 5.3 Implement `toggleDetails()`
     - Toggle `hidden` attribute on `#detail-panel`
     - Toggle `aria-expanded` between `"true"` and `"false"` on `#toggle-details`
     - Update button text between `"Show details"` and `"Hide details"`
     - _Requirements: 5.5, 5.8, 8.2_
 
-  - [ ] 5.4 Implement `handleSubmit(event)` and wire the form
+  - [x] 5.4 Implement `handleSubmit(event)` and wire the form
     - Prevent default form submission
     - Call `clearErrors()`, read input values, call `validateTime()` on each
     - On validation failure: call `renderErrors()`, return without computing
@@ -96,29 +96,29 @@ Build a self-contained, three-file (index.html, css/style.css, js/script.js) web
     - Wire `handleSubmit` to `calculator-form`'s `submit` event and `toggleDetails` to `#toggle-details`'s `click` event
     - _Requirements: 2.1, 2.2, 2.5, 3.1, 3.4, 4.1, 4.2, 4.3, 6.3_
 
-- [ ] 6. Checkpoint — Verify form submission, validation, and result display work end-to-end
+- [x] 6. Checkpoint — Verify form submission, validation, and result display work end-to-end
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 7. Implement styles in `css/style.css`
-  - [ ] 7.1 Implement base layout and typography
+- [x] 7. Implement styles in `css/style.css`
+  - [x] 7.1 Implement base layout and typography
     - Mobile-first single-column flexbox layout, `max-width: 480px`, centered
     - System font stack; large bold display for `#result-isha` (primary result)
     - Base styles written for 320px minimum width; no layout changes needed above 480px
     - _Requirements: 8.3_
 
-  - [ ] 7.2 Implement color, contrast, and interactive states
+  - [x] 7.2 Implement color, contrast, and interactive states
     - Choose accent color for primary result and submit button
     - Verify all foreground/background color pairs meet WCAG 2.1 AA contrast ratio ≥ 4.5:1 for normal text
     - Style error messages in a visually distinct color (also WCAG AA compliant)
     - Style `:focus-visible` outlines for keyboard navigation on all interactive elements
     - _Requirements: 8.2, 8.4_
 
-  - [ ] 7.3 Implement detail panel show/hide CSS
+  - [x] 7.3 Implement detail panel show/hide CSS
     - Detail panel hidden via `display: none` when `hidden` attribute is present
     - Ensure no horizontal overflow at 320px screen width
     - _Requirements: 5.8, 8.3_
 
-- [ ] 8. Final checkpoint — Ensure all tests pass and accessibility requirements are met
+- [x] 8. Final checkpoint — Ensure all tests pass and accessibility requirements are met
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes

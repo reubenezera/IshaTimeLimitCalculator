@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isha Time Limit Calculator</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Isha Time Limit Calculator</h1>
+
+      <form id="calculator-form" novalidate>
+        <div class="field">
+          <label for="maghrib">Maghrib time</label>
+          <input
+            type="time"
+            id="maghrib"
+            name="maghrib"
+            required
+            aria-describedby="maghrib-error"
+          />
+          <span class="error" role="alert" id="maghrib-error"></span>
+        </div>
+
+        <div class="field">
+          <label for="fajr">Next Fajr time</label>
+          <input
+            type="time"
+            id="fajr"
+            name="fajr"
+            required
+            aria-describedby="fajr-error"
+          />
+          <span class="error" role="alert" id="fajr-error"></span>
+        </div>
+
+        <div class="field">
+          <label for="location">Location (optional)</label>
+          <input
+            type="text"
+            id="location"
+            name="location"
+            aria-describedby="location-hint"
+          />
+          <span class="hint" id="location-hint">Displayed with the result only</span>
+        </div>
+
+        <button type="submit">Calculate</button>
+      </form>
+
+      <section id="result" hidden aria-live="polite">
+        <p id="result-location"></p>
+        <p class="result-label">Isha limit</p>
+        <p id="result-isha" class="result-primary"></p>
+        <p id="result-maghrib"></p>
+        <p id="result-fajr"></p>
+        <button id="toggle-details" aria-expanded="false"
+                aria-controls="detail-panel">Show details</button>
+        <div id="detail-panel" hidden>
+          <p id="result-night-interval"></p>
+          <p id="result-half-night"></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,1 +1,1 @@
-# [WORK IN PROGRESS] Isha Time Limit Calculator
+# Isha Time Limit Calculator
